@@ -1,4 +1,4 @@
-## ECO32 musl Port
+## ECO32 musl-libc Port
 This is the official musl-libc port for the ECO32.
 It was ported as a part of my bachelor degree and to this date is functional.
 
