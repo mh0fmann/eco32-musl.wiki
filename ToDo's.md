@@ -1,0 +1,1 @@
+* The atomic operations defined and implemented in arch/eco32/atomic_arch.h may be bugged and need to be looked into.
