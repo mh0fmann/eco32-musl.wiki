@@ -1,14 +1,14 @@
 ## ECO32 musl Port
-This is the musl port for the ECO32.
+This is the official musl-libc port for the ECO32.
 It was ported as a part of my bachelor degree and to this date is functional.
 
-Note that this port only supports static linking due to the fact that the current toolchain does not support dynamic linking
+Note that this port only supports static linking due to the fact that the current toolchain does not support dynamic linking.
 
 If you have any questions (or are eager to contribute to this project), don't hesitate to contact me by email to
 
 Martin.Hofman@mni.thm.de
 
-or join #eco32-linux on irc.quakenet.org
+or join #eco32 on irc.quakenet.org
 
 ## ECO32
 ECO32 is a simple, fast 32-bit processor that runs C code, currently
